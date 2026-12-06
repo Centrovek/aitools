@@ -1,0 +1,348 @@
+gpt-oss:20b-8k           write   Python          run0 16/16  12.7s 
+gpt-oss:20b-8k           write   Python          run1 16/16  17.6s 
+gpt-oss:20b-8k           write   Python          run2 16/16   9.9s 
+gpt-oss:20b-8k           write   JavaScript      run0 16/16   9.4s 
+gpt-oss:20b-8k           write   JavaScript      run1 16/16  12.6s 
+gpt-oss:20b-8k           write   JavaScript      run2 16/16   9.7s 
+gpt-oss:20b-8k           write   TypeScript      run0 16/16   9.3s 
+gpt-oss:20b-8k           write   TypeScript      run1 16/16   7.3s 
+gpt-oss:20b-8k           write   TypeScript      run2 16/16  12.1s 
+gpt-oss:20b-8k           write   Bash            run0 16/16  13.6s 
+gpt-oss:20b-8k           write   Bash            run1 16/16  25.7s 
+gpt-oss:20b-8k           write   Bash            run2 16/16  11.6s 
+gpt-oss:20b-8k           write   C               run0 16/16  54.8s 
+gpt-oss:20b-8k           write   C               run1 16/16  19.0s 
+gpt-oss:20b-8k           write   C               run2 16/16  21.9s 
+gpt-oss:20b-8k           write   C++             run0 16/16  20.3s 
+gpt-oss:20b-8k           write   C++             run1 16/16  19.6s 
+gpt-oss:20b-8k           write   C++             run2 16/16  15.2s 
+gpt-oss:20b-8k           write   Rust            run0 16/16  13.4s 
+gpt-oss:20b-8k           write   Rust            run1 16/16  18.2s 
+gpt-oss:20b-8k           write   Rust            run2 16/16  11.5s 
+gpt-oss:20b-8k           write   Ruby            run0 16/16   7.9s 
+gpt-oss:20b-8k           write   Ruby            run1 16/16  11.1s 
+gpt-oss:20b-8k           write   Ruby            run2 16/16   6.8s 
+gpt-oss:20b-8k           write   SQL (SQLite)    run0 1/1   2.7s 
+gpt-oss:20b-8k           write   SQL (SQLite)    run1 1/1   1.7s 
+gpt-oss:20b-8k           write   SQL (SQLite)    run2 1/1   2.8s 
+gpt-oss:20b-8k           predict Python          run0 exact=True loose=True   8.9s
+gpt-oss:20b-8k           predict Python          run1 exact=False loose=False  13.8s
+gpt-oss:20b-8k           predict Python          run2 exact=False loose=False  16.0s
+gpt-oss:20b-8k           predict JavaScript      run0 exact=False loose=False  10.0s
+gpt-oss:20b-8k           predict JavaScript      run1 exact=True loose=True   9.9s
+gpt-oss:20b-8k           predict JavaScript      run2 exact=False loose=False   8.4s
+gpt-oss:20b-8k           predict TypeScript      run0 exact=True loose=True   7.6s
+gpt-oss:20b-8k           predict TypeScript      run1 exact=True loose=True  15.9s
+gpt-oss:20b-8k           predict TypeScript      run2 exact=False loose=False   6.1s
+gpt-oss:20b-8k           predict Bash            run0 exact=True loose=True  21.4s
+gpt-oss:20b-8k           predict Bash            run1 exact=True loose=True  20.5s
+gpt-oss:20b-8k           predict Bash            run2 exact=False loose=True  12.5s
+gpt-oss:20b-8k           predict C               run0 exact=True loose=True  26.0s
+resuming: 40 results already saved, skipping those
+gpt-oss:20b-8k           predict C               run1 exact=True loose=True  13.4s
+gpt-oss:20b-8k           predict C               run2 exact=True loose=True   9.3s
+gpt-oss:20b-8k           predict C++             run0 exact=False loose=True   6.2s
+gpt-oss:20b-8k           predict C++             run1 exact=True loose=True   8.2s
+gpt-oss:20b-8k           predict C++             run2 exact=True loose=True  11.4s
+gpt-oss:20b-8k           predict Rust            run0 exact=True loose=True  10.1s
+gpt-oss:20b-8k           predict Rust            run1 exact=True loose=True  15.0s
+gpt-oss:20b-8k           predict Rust            run2 exact=True loose=True  11.3s
+gpt-oss:20b-8k           predict Ruby            run0 exact=True loose=True   5.8s
+gpt-oss:20b-8k           predict Ruby            run1 exact=True loose=True   6.5s
+gpt-oss:20b-8k           predict Ruby            run2 exact=True loose=True   7.5s
+gpt-oss:20b-8k           predict SQL (SQLite)    run0 exact=False loose=False  30.7s
+gpt-oss:20b-8k           predict SQL (SQLite)    run1 exact=False loose=False  19.4s
+gpt-oss:20b-8k           predict SQL (SQLite)    run2 exact=False loose=False  23.4s
+gpt-oss:20b-8k           predict Go              run0 exact=True loose=True   9.8s
+gpt-oss:20b-8k           predict Go              run1 exact=True loose=True  11.9s
+gpt-oss:20b-8k           predict Go              run2 exact=False loose=False  16.4s
+gpt-oss:20b-8k           predict Kotlin          run0 exact=False loose=False   4.7s
+gpt-oss:20b-8k           predict Kotlin          run1 exact=True loose=True   6.6s
+gpt-oss:20b-8k           predict Kotlin          run2 exact=True loose=True   5.4s
+gpt-oss:20b-8k           predict BASIC (QBasic)  run0 exact=False loose=False  10.0s
+gpt-oss:20b-8k           predict BASIC (QBasic)  run1 exact=False loose=False  16.0s
+gpt-oss:20b-8k           predict BASIC (QBasic)  run2 exact=False loose=False   9.7s
+gpt-oss:20b-8k           predict PostgreSQL      run0 exact=False loose=False  28.2s
+gpt-oss:20b-8k           predict PostgreSQL      run1 exact=False loose=False  22.7s
+gpt-oss:20b-8k           predict PostgreSQL      run2 exact=False loose=False  26.7s
+gemma4:12b-it-qat-256k   write   Python          run0 16/16 118.6s 
+gemma4:12b-it-qat-256k   write   Python          run1 16/16 153.6s 
+gemma4:12b-it-qat-256k   write   Python          run2 16/16 132.7s 
+gemma4:12b-it-qat-256k   write   JavaScript      run0 16/16 117.8s 
+gemma4:12b-it-qat-256k   write   JavaScript      run1 16/16 115.5s 
+gemma4:12b-it-qat-256k   write   JavaScript      run2 16/16  54.6s 
+gemma4:12b-it-qat-256k   write   TypeScript      run0 16/16  62.5s 
+gemma4:12b-it-qat-256k   write   TypeScript      run1 16/16  65.5s 
+gemma4:12b-it-qat-256k   write   TypeScript      run2 16/16  62.5s 
+gemma4:12b-it-qat-256k   write   Bash            run0 16/16 114.7s 
+gemma4:12b-it-qat-256k   write   Bash            run1 16/16 146.3s 
+gemma4:12b-it-qat-256k   write   Bash            run2 16/16  64.3s 
+gemma4:12b-it-qat-256k   write   C               run0 16/16  79.1s 
+gemma4:12b-it-qat-256k   write   C               run1 16/16  98.1s 
+gemma4:12b-it-qat-256k   write   C               run2 16/16 118.5s 
+gemma4:12b-it-qat-256k   write   C++             run0 16/16  98.5s 
+gemma4:12b-it-qat-256k   write   C++             run1 16/16  78.3s 
+gemma4:12b-it-qat-256k   write   C++             run2 16/16 108.8s 
+gemma4:12b-it-qat-256k   write   Rust            run0 16/16 144.2s 
+gemma4:12b-it-qat-256k   write   Rust            run1 16/16 106.4s 
+gemma4:12b-it-qat-256k   write   Rust            run2 16/16  98.8s 
+gemma4:12b-it-qat-256k   write   Ruby            run0 16/16 109.8s 
+gemma4:12b-it-qat-256k   write   Ruby            run1 16/16  65.4s 
+gemma4:12b-it-qat-256k   write   Ruby            run2 16/16  66.9s 
+gemma4:12b-it-qat-256k   write   SQL (SQLite)    run0 1/1   9.3s 
+gemma4:12b-it-qat-256k   write   SQL (SQLite)    run1 1/1   7.4s 
+gemma4:12b-it-qat-256k   write   SQL (SQLite)    run2 1/1   7.5s 
+gemma4:12b-it-qat-256k   predict Python          run0 exact=True loose=True  27.2s
+gemma4:12b-it-qat-256k   predict Python          run1 exact=True loose=True  26.8s
+gemma4:12b-it-qat-256k   predict Python          run2 exact=True loose=True  28.6s
+gemma4:12b-it-qat-256k   predict JavaScript      run0 exact=False loose=False  23.8s
+gemma4:12b-it-qat-256k   predict JavaScript      run1 exact=False loose=False 156.6s
+gemma4:12b-it-qat-256k   predict JavaScript      run2 exact=False loose=False  22.7s
+gemma4:12b-it-qat-256k   predict TypeScript      run0 exact=True loose=True  20.8s
+gemma4:12b-it-qat-256k   predict TypeScript      run1 exact=True loose=True  36.5s
+gemma4:12b-it-qat-256k   predict TypeScript      run2 exact=False loose=False  13.5s
+gemma4:12b-it-qat-256k   predict Bash            run0 exact=True loose=True  54.6s
+gemma4:12b-it-qat-256k   predict Bash            run1 exact=False loose=False  52.0s
+gemma4:12b-it-qat-256k   predict Bash            run2 exact=True loose=True  54.5s
+gemma4:12b-it-qat-256k   predict C               run0 exact=False loose=True  18.5s
+gemma4:12b-it-qat-256k   predict C               run1 exact=False loose=True  45.6s
+gemma4:12b-it-qat-256k   predict C               run2 exact=True loose=True  30.3s
+gemma4:12b-it-qat-256k   predict C++             run0 exact=False loose=True  27.5s
+gemma4:12b-it-qat-256k   predict C++             run1 exact=True loose=True  34.2s
+gemma4:12b-it-qat-256k   predict C++             run2 exact=False loose=False  36.0s
+gemma4:12b-it-qat-256k   predict Rust            run0 exact=True loose=True  23.2s
+gemma4:12b-it-qat-256k   predict Rust            run1 exact=True loose=True  17.2s
+gemma4:12b-it-qat-256k   predict Rust            run2 exact=True loose=True  19.3s
+gemma4:12b-it-qat-256k   predict Ruby            run0 exact=False loose=True  15.7s
+gemma4:12b-it-qat-256k   predict Ruby            run1 exact=True loose=True  30.6s
+gemma4:12b-it-qat-256k   predict Ruby            run2 exact=True loose=True  30.4s
+gemma4:12b-it-qat-256k   predict SQL (SQLite)    run0 exact=True loose=True  48.3s
+gemma4:12b-it-qat-256k   predict SQL (SQLite)    run1 exact=True loose=True  27.2s
+gemma4:12b-it-qat-256k   predict SQL (SQLite)    run2 exact=True loose=True  40.1s
+gemma4:12b-it-qat-256k   predict Go              run0 exact=True loose=True  35.0s
+gemma4:12b-it-qat-256k   predict Go              run1 exact=True loose=True  41.5s
+gemma4:12b-it-qat-256k   predict Go              run2 exact=True loose=True  48.5s
+gemma4:12b-it-qat-256k   predict Kotlin          run0 exact=True loose=True  21.1s
+gemma4:12b-it-qat-256k   predict Kotlin          run1 exact=True loose=True  27.8s
+gemma4:12b-it-qat-256k   predict Kotlin          run2 exact=True loose=True  26.3s
+gemma4:12b-it-qat-256k   predict BASIC (QBasic)  run0 exact=False loose=False  78.5s
+gemma4:12b-it-qat-256k   predict BASIC (QBasic)  run1 exact=False loose=False  84.9s
+gemma4:12b-it-qat-256k   predict BASIC (QBasic)  run2 exact=False loose=False  26.6s
+gemma4:12b-it-qat-256k   predict PostgreSQL      run0 exact=False loose=False  39.5s
+gemma4:12b-it-qat-256k   predict PostgreSQL      run1 exact=False loose=False  77.4s
+gemma4:12b-it-qat-256k   predict PostgreSQL      run2 exact=False loose=False  73.0s
+gemma4:e4b-128k          write   Python          run0 16/16   9.6s 
+gemma4:e4b-128k          write   Python          run1 16/16   7.6s 
+gemma4:e4b-128k          write   Python          run2 16/16   7.3s 
+gemma4:e4b-128k          write   JavaScript      run0 16/16   7.4s 
+gemma4:e4b-128k          write   JavaScript      run1 16/16   5.8s 
+gemma4:e4b-128k          write   JavaScript      run2 16/16   6.6s 
+gemma4:e4b-128k          write   TypeScript      run0 11/16   8.8s 
+gemma4:e4b-128k          write   TypeScript      run1 16/16   5.0s 
+gemma4:e4b-128k          write   TypeScript      run2 0/16   6.2s tsc: ../../../../../tmp/langtest-ih2g04de/tmpq1r6fe1r/a.ts(19,35): error TS1508:
+gemma4:e4b-128k          write   Bash            run0 16/16  10.1s 
+gemma4:e4b-128k          write   Bash            run1 9/16   6.9s 
+gemma4:e4b-128k          write   Bash            run2 9/16  17.7s 
+gemma4:e4b-128k          write   C               run0 15/16   7.4s 
+gemma4:e4b-128k          write   C               run1 0/16   5.1s compile: /tmp/langtest-ih2g04de/tmp6qkii4hu/a.c: In function ‘parse_duration’:
+/
+gemma4:e4b-128k          write   C               run2 11/16   7.4s 
+gemma4:e4b-128k          write   C++             run0 15/16   6.8s 
+gemma4:e4b-128k          write   C++             run1 15/16  12.3s 
+gemma4:e4b-128k          write   C++             run2 16/16   6.4s 
+gemma4:e4b-128k          write   Rust            run0 15/16   9.2s 
+gemma4:e4b-128k          write   Rust            run1 11/16   6.8s 
+gemma4:e4b-128k          write   Rust            run2 16/16   8.2s 
+gemma4:e4b-128k          write   Ruby            run0 9/16   4.6s 
+gemma4:e4b-128k          write   Ruby            run1 16/16   5.4s 
+gemma4:e4b-128k          write   Ruby            run2 13/16   9.7s 
+gemma4:e4b-128k          write   SQL (SQLite)    run0 1/1   1.2s 
+gemma4:e4b-128k          write   SQL (SQLite)    run1 1/1   1.3s 
+gemma4:e4b-128k          write   SQL (SQLite)    run2 1/1   2.0s 
+gemma4:e4b-128k          predict Python          run0 exact=False loose=False   3.8s
+gemma4:e4b-128k          predict Python          run1 exact=True loose=True   4.0s
+gemma4:e4b-128k          predict Python          run2 exact=False loose=False   3.1s
+gemma4:e4b-128k          predict JavaScript      run0 exact=False loose=False   6.5s
+gemma4:e4b-128k          predict JavaScript      run1 exact=False loose=False   4.8s
+gemma4:e4b-128k          predict JavaScript      run2 exact=False loose=False   3.8s
+gemma4:e4b-128k          predict TypeScript      run0 exact=False loose=False   4.8s
+gemma4:e4b-128k          predict TypeScript      run1 exact=False loose=False   3.9s
+gemma4:e4b-128k          predict TypeScript      run2 exact=False loose=False   4.0s
+gemma4:e4b-128k          predict Bash            run0 exact=False loose=False   4.3s
+gemma4:e4b-128k          predict Bash            run1 exact=False loose=False   5.7s
+gemma4:e4b-128k          predict Bash            run2 exact=False loose=False   0.2s
+gemma4:e4b-128k          predict C               run0 exact=False loose=True   3.8s
+gemma4:e4b-128k          predict C               run1 exact=False loose=False   4.3s
+gemma4:e4b-128k          predict C               run2 exact=False loose=True   3.0s
+gemma4:e4b-128k          predict C++             run0 exact=False loose=False   2.3s
+gemma4:e4b-128k          predict C++             run1 exact=True loose=True   3.3s
+gemma4:e4b-128k          predict C++             run2 exact=True loose=True   2.7s
+gemma4:e4b-128k          predict Rust            run0 exact=True loose=True   2.7s
+gemma4:e4b-128k          predict Rust            run1 exact=True loose=True   3.1s
+gemma4:e4b-128k          predict Rust            run2 exact=False loose=False   2.5s
+gemma4:e4b-128k          predict Ruby            run0 exact=False loose=False   2.7s
+gemma4:e4b-128k          predict Ruby            run1 exact=False loose=False   4.1s
+gemma4:e4b-128k          predict Ruby            run2 exact=False loose=False   3.6s
+gemma4:e4b-128k          predict SQL (SQLite)    run0 exact=False loose=False   4.9s
+gemma4:e4b-128k          predict SQL (SQLite)    run1 exact=False loose=False   3.0s
+gemma4:e4b-128k          predict SQL (SQLite)    run2 exact=False loose=False   5.1s
+gemma4:e4b-128k          predict Go              run0 exact=False loose=False   4.2s
+gemma4:e4b-128k          predict Go              run1 exact=False loose=False   3.7s
+gemma4:e4b-128k          predict Go              run2 exact=False loose=False   5.3s
+gemma4:e4b-128k          predict Kotlin          run0 exact=True loose=True   2.5s
+gemma4:e4b-128k          predict Kotlin          run1 exact=True loose=True   2.7s
+gemma4:e4b-128k          predict Kotlin          run2 exact=True loose=True   2.3s
+gemma4:e4b-128k          predict BASIC (QBasic)  run0 exact=False loose=False   2.5s
+gemma4:e4b-128k          predict BASIC (QBasic)  run1 exact=False loose=False   3.0s
+gemma4:e4b-128k          predict BASIC (QBasic)  run2 exact=False loose=False   2.2s
+gemma4:e4b-128k          predict PostgreSQL      run0 exact=False loose=False   5.2s
+gemma4:e4b-128k          predict PostgreSQL      run1 exact=False loose=False   5.7s
+gemma4:e4b-128k          predict PostgreSQL      run2 exact=False loose=False   5.2s
+resuming: 198 results already saved, skipping those
+gemma4:12b-it-qat        write   Python          run0 0/16  41.8s Traceback (most recent call last):
+  File "/tmp/langtest-obk8yxoo/tmpbi4ahjj8/a.
+gemma4:12b-it-qat        write   Python          run1 0/16  41.8s Traceback (most recent call last):
+  File "/tmp/langtest-obk8yxoo/tmpwq1fitwc/a.
+gemma4:12b-it-qat        write   Python          run2 0/16  41.8s Traceback (most recent call last):
+  File "/tmp/langtest-obk8yxoo/tmpfoye3g74/a.
+gemma4:12b-it-qat        write   JavaScript      run0 0/16  41.9s /tmp/langtest-obk8yxoo/tmpnr2w7zxn/a.js:3
+for (const c of ["1h30m15s", "45s", "2
+gemma4:12b-it-qat        write   JavaScript      run1 0/16  41.9s /tmp/langtest-obk8yxoo/tmpm_xsh923/a.js:3
+for (const c of ["1h30m15s", "45s", "2
+gemma4:12b-it-qat        write   JavaScript      run2 0/16  41.9s /tmp/langtest-obk8yxoo/tmphuaooye7/a.js:3
+for (const c of ["1h30m15s", "45s", "2
+gemma4:12b-it-qat        write   TypeScript      run0 0/16  41.9s tsc: ../../../../../tmp/langtest-obk8yxoo/tmpxxnihmha/a.ts(3,144): error TS2304:
+gemma4:12b-it-qat        write   TypeScript      run1 0/16  41.8s tsc: ../../../../../tmp/langtest-obk8yxoo/tmp3zkmcfww/a.ts(3,144): error TS2304:
+gemma4:12b-it-qat        write   TypeScript      run2 0/16  41.8s tsc: ../../../../../tmp/langtest-obk8yxoo/tmpklh0ez8h/a.ts(3,144): error TS2304:
+gemma4:12b-it-qat        write   Bash            run0 0/16  41.7s /tmp/langtest-obk8yxoo/tmpkrq54lml/a.sh: line 3: parse_duration: command not fou
+gemma4:12b-it-qat        write   Bash            run1 0/16  41.8s /tmp/langtest-obk8yxoo/tmpakp2zw37/a.sh: line 3: parse_duration: command not fou
+gemma4:12b-it-qat        write   Bash            run2 0/16  41.8s /tmp/langtest-obk8yxoo/tmpp3d_p4x9/a.sh: line 3: parse_duration: command not fou
+gemma4:12b-it-qat        write   C               run0 0/16  41.8s compile: /tmp/langtest-obk8yxoo/tmpp84z8h6e/a.c: In function ‘main’:
+/tmp/langte
+gemma4:12b-it-qat        write   C               run1 0/16  41.9s compile: /tmp/langtest-obk8yxoo/tmpqalolfyf/a.c: In function ‘main’:
+/tmp/langte
+gemma4:12b-it-qat        write   C               run2 0/16  41.9s compile: /tmp/langtest-obk8yxoo/tmp3n717aew/a.c: In function ‘main’:
+/tmp/langte
+gemma4:12b-it-qat        write   C++             run0 0/16  41.9s compile: /tmp/langtest-obk8yxoo/tmpg50kal8c/a.cpp: In function ‘int main()’:
+/tm
+gemma4:12b-it-qat        write   C++             run1 0/16  41.8s compile: /tmp/langtest-obk8yxoo/tmpj2qecz11/a.cpp: In function ‘int main()’:
+/tm
+gemma4:12b-it-qat        write   C++             run2 0/16  41.8s compile: /tmp/langtest-obk8yxoo/tmpsxeiblns/a.cpp: In function ‘int main()’:
+/tm
+gemma4:12b-it-qat        write   Rust            run0 0/16  41.8s compile: error[E0425]: cannot find function `parse_duration` in this scope
+ --> 
+gemma4:12b-it-qat        write   Rust            run1 16/16  41.5s 
+gemma4:12b-it-qat        write   Rust            run2 0/16  41.8s compile: error[E0425]: cannot find function `parse_duration` in this scope
+ --> 
+gemma4:12b-it-qat        write   Ruby            run0 0/16  41.9s /tmp/langtest-obk8yxoo/tmpz9otcvfc/a.rb:3:in 'block in <main>': undefined method
+gemma4:12b-it-qat        write   Ruby            run1 0/16  41.9s /tmp/langtest-obk8yxoo/tmpt22ull3u/a.rb:3:in 'block in <main>': undefined method
+gemma4:12b-it-qat        write   Ruby            run2 0/16  41.9s /tmp/langtest-obk8yxoo/tmp3inis863/a.rb:3:in 'block in <main>': undefined method
+gemma4:12b-it-qat        write   SQL (SQLite)    run0 1/1   9.4s 
+gemma4:12b-it-qat        write   SQL (SQLite)    run1 1/1  10.5s 
+gemma4:12b-it-qat        write   SQL (SQLite)    run2 1/1  14.0s 
+gemma4:12b-it-qat        predict Python          run0 exact=True loose=True  19.3s
+gemma4:12b-it-qat        predict Python          run1 exact=True loose=True  32.5s
+gemma4:12b-it-qat        predict Python          run2 exact=False loose=False  23.1s
+gemma4:12b-it-qat        predict JavaScript      run0 exact=False loose=False  41.8s
+gemma4:12b-it-qat        predict JavaScript      run1 exact=False loose=False  20.7s
+gemma4:12b-it-qat        predict JavaScript      run2 exact=False loose=False  41.7s
+gemma4:12b-it-qat        predict TypeScript      run0 exact=False loose=False  40.4s
+gemma4:12b-it-qat        predict TypeScript      run1 exact=False loose=False  41.6s
+gemma4:12b-it-qat        predict TypeScript      run2 exact=False loose=False  11.2s
+gemma4:12b-it-qat        predict Bash            run0 exact=False loose=False  41.9s
+gemma4:12b-it-qat        predict Bash            run1 exact=False loose=False  41.9s
+gemma4:12b-it-qat        predict Bash            run2 exact=False loose=False  41.9s
+gemma4:12b-it-qat        predict C               run0 exact=True loose=True  37.5s
+gemma4:12b-it-qat        predict C               run1 exact=False loose=True  38.4s
+gemma4:12b-it-qat        predict C               run2 exact=True loose=True  31.2s
+gemma4:12b-it-qat        predict C++             run0 exact=False loose=False  28.4s
+gemma4:12b-it-qat        predict C++             run1 exact=False loose=False  40.5s
+gemma4:12b-it-qat        predict C++             run2 exact=False loose=False  22.2s
+gemma4:12b-it-qat        predict Rust            run0 exact=True loose=True  22.2s
+gemma4:12b-it-qat        predict Rust            run1 exact=True loose=True  16.2s
+gemma4:12b-it-qat        predict Rust            run2 exact=True loose=True  25.1s
+gemma4:12b-it-qat        predict Ruby            run0 exact=True loose=True  35.4s
+gemma4:12b-it-qat        predict Ruby            run1 exact=True loose=True  29.8s
+gemma4:12b-it-qat        predict Ruby            run2 exact=False loose=True  28.2s
+gemma4:12b-it-qat        predict SQL (SQLite)    run0 exact=False loose=False  41.9s
+gemma4:12b-it-qat        predict SQL (SQLite)    run1 exact=True loose=True  34.6s
+gemma4:12b-it-qat        predict SQL (SQLite)    run2 exact=False loose=False  41.9s
+gemma4:12b-it-qat        predict Go              run0 exact=True loose=True  37.2s
+gemma4:12b-it-qat        predict Go              run1 exact=False loose=False  41.6s
+gemma4:12b-it-qat        predict Go              run2 exact=False loose=False  41.6s
+gemma4:12b-it-qat        predict Kotlin          run0 exact=True loose=True  32.5s
+gemma4:12b-it-qat        predict Kotlin          run1 exact=True loose=True  17.2s
+gemma4:12b-it-qat        predict Kotlin          run2 exact=True loose=True  23.6s
+gemma4:12b-it-qat        predict BASIC (QBasic)  run0 exact=False loose=False  41.6s
+gemma4:12b-it-qat        predict BASIC (QBasic)  run1 exact=False loose=False  41.5s
+gemma4:12b-it-qat        predict BASIC (QBasic)  run2 exact=False loose=False  41.6s
+gemma4:12b-it-qat        predict PostgreSQL      run0 exact=False loose=False  40.9s
+gemma4:12b-it-qat        predict PostgreSQL      run1 exact=False loose=False  39.2s
+gemma4:12b-it-qat        predict PostgreSQL      run2 exact=False loose=False  40.8s
+resuming: 264 results already saved, skipping those
+gemma4:26b-a4b-iq3s-30k  write   Python          run0 16/16  28.0s 
+gemma4:26b-a4b-iq3s-30k  write   Python          run1 16/16  27.6s 
+gemma4:26b-a4b-iq3s-30k  write   Python          run2 16/16  30.6s 
+gemma4:26b-a4b-iq3s-30k  write   JavaScript      run0 16/16  44.0s 
+gemma4:26b-a4b-iq3s-30k  write   JavaScript      run1 16/16  24.4s 
+gemma4:26b-a4b-iq3s-30k  write   JavaScript      run2 16/16  47.2s 
+gemma4:26b-a4b-iq3s-30k  write   TypeScript      run0 16/16  36.0s 
+gemma4:26b-a4b-iq3s-30k  write   TypeScript      run1 16/16  54.0s 
+gemma4:26b-a4b-iq3s-30k  write   TypeScript      run2 16/16  37.0s 
+gemma4:26b-a4b-iq3s-30k  write   Bash            run0 16/16  61.9s 
+gemma4:26b-a4b-iq3s-30k  write   Bash            run1 16/16  46.4s 
+gemma4:26b-a4b-iq3s-30k  write   Bash            run2 16/16  52.4s 
+gemma4:26b-a4b-iq3s-30k  write   C               run0 16/16  30.1s 
+gemma4:26b-a4b-iq3s-30k  write   C               run1 16/16  49.2s 
+gemma4:26b-a4b-iq3s-30k  write   C               run2 16/16  35.2s 
+gemma4:26b-a4b-iq3s-30k  write   C++             run0 16/16  23.0s 
+gemma4:26b-a4b-iq3s-30k  write   C++             run1 16/16  32.5s 
+gemma4:26b-a4b-iq3s-30k  write   C++             run2 16/16  30.6s 
+gemma4:26b-a4b-iq3s-30k  write   Rust            run0 16/16  44.2s 
+gemma4:26b-a4b-iq3s-30k  write   Rust            run1 16/16  35.0s 
+gemma4:26b-a4b-iq3s-30k  write   Rust            run2 16/16  48.7s 
+gemma4:26b-a4b-iq3s-30k  write   Ruby            run0 16/16  36.5s 
+gemma4:26b-a4b-iq3s-30k  write   Ruby            run1 16/16  39.6s 
+gemma4:26b-a4b-iq3s-30k  write   Ruby            run2 16/16  21.3s 
+gemma4:26b-a4b-iq3s-30k  write   SQL (SQLite)    run0 1/1   5.8s 
+gemma4:26b-a4b-iq3s-30k  write   SQL (SQLite)    run1 1/1   5.5s 
+gemma4:26b-a4b-iq3s-30k  write   SQL (SQLite)    run2 1/1   4.2s 
+gemma4:26b-a4b-iq3s-30k  predict Python          run0 exact=True loose=True  18.0s
+gemma4:26b-a4b-iq3s-30k  predict Python          run1 exact=True loose=True  24.2s
+gemma4:26b-a4b-iq3s-30k  predict Python          run2 exact=True loose=True  19.8s
+gemma4:26b-a4b-iq3s-30k  predict JavaScript      run0 exact=False loose=False  17.1s
+gemma4:26b-a4b-iq3s-30k  predict JavaScript      run1 exact=False loose=False  35.9s
+gemma4:26b-a4b-iq3s-30k  predict JavaScript      run2 exact=False loose=False  37.0s
+gemma4:26b-a4b-iq3s-30k  predict TypeScript      run0 exact=True loose=True  20.6s
+gemma4:26b-a4b-iq3s-30k  predict TypeScript      run1 exact=True loose=True  21.3s
+gemma4:26b-a4b-iq3s-30k  predict TypeScript      run2 exact=True loose=True  26.5s
+gemma4:26b-a4b-iq3s-30k  predict Bash            run0 exact=True loose=True  34.3s
+gemma4:26b-a4b-iq3s-30k  predict Bash            run1 exact=False loose=True  16.5s
+gemma4:26b-a4b-iq3s-30k  predict Bash            run2 exact=False loose=True  24.8s
+gemma4:26b-a4b-iq3s-30k  predict C               run0 exact=True loose=True  27.3s
+gemma4:26b-a4b-iq3s-30k  predict C               run1 exact=True loose=True  29.9s
+gemma4:26b-a4b-iq3s-30k  predict C               run2 exact=True loose=True  26.1s
+gemma4:26b-a4b-iq3s-30k  predict C++             run0 exact=True loose=True  24.5s
+gemma4:26b-a4b-iq3s-30k  predict C++             run1 exact=True loose=True  15.4s
+gemma4:26b-a4b-iq3s-30k  predict C++             run2 exact=True loose=True  25.4s
+gemma4:26b-a4b-iq3s-30k  predict Rust            run0 exact=True loose=True  14.6s
+gemma4:26b-a4b-iq3s-30k  predict Rust            run1 exact=True loose=True  25.1s
+gemma4:26b-a4b-iq3s-30k  predict Rust            run2 exact=True loose=True  14.1s
+gemma4:26b-a4b-iq3s-30k  predict Ruby            run0 exact=False loose=False  25.2s
+gemma4:26b-a4b-iq3s-30k  predict Ruby            run1 exact=True loose=True  29.8s
+gemma4:26b-a4b-iq3s-30k  predict Ruby            run2 exact=True loose=True  25.7s
+gemma4:26b-a4b-iq3s-30k  predict SQL (SQLite)    run0 exact=True loose=True  39.8s
+gemma4:26b-a4b-iq3s-30k  predict SQL (SQLite)    run1 exact=True loose=True  26.8s
+gemma4:26b-a4b-iq3s-30k  predict SQL (SQLite)    run2 exact=True loose=True  24.3s
+gemma4:26b-a4b-iq3s-30k  predict Go              run0 exact=True loose=True  33.6s
+gemma4:26b-a4b-iq3s-30k  predict Go              run1 exact=True loose=True  41.4s
+gemma4:26b-a4b-iq3s-30k  predict Go              run2 exact=True loose=True  20.1s
+gemma4:26b-a4b-iq3s-30k  predict Kotlin          run0 exact=True loose=True  15.2s
+gemma4:26b-a4b-iq3s-30k  predict Kotlin          run1 exact=True loose=True  12.4s
+gemma4:26b-a4b-iq3s-30k  predict Kotlin          run2 exact=True loose=True  22.6s
+gemma4:26b-a4b-iq3s-30k  predict BASIC (QBasic)  run0 exact=False loose=False  63.3s
+gemma4:26b-a4b-iq3s-30k  predict BASIC (QBasic)  run1 exact=False loose=False  67.0s
+gemma4:26b-a4b-iq3s-30k  predict BASIC (QBasic)  run2 exact=False loose=False  34.5s
+gemma4:26b-a4b-iq3s-30k  predict PostgreSQL      run0 exact=False loose=False  48.5s
+gemma4:26b-a4b-iq3s-30k  predict PostgreSQL      run1 exact=False loose=False  32.0s
+gemma4:26b-a4b-iq3s-30k  predict PostgreSQL      run2 exact=False loose=False  49.9s
