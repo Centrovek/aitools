@@ -34,24 +34,27 @@ the idle usage (`nvidia-smi --query-gpu=memory.used --format=csv`) with your res
 | `context_test/context_test_builtin.py` | Same test without `num_ctx`, so each model's built-in context is used. |
 | `context_test/*.out` | Results: base models and built-in copies (2026-12-04), gemma4:e4b-128k (2026-12-05). |
 | `gpu_fit/gpu_fit.py` | Finds the largest `num_ctx` a model can use and still load fully on the GPU. |
-| `modelfiles/` | Modelfiles for the model copies with a built-in context size. |
+| `models/` | `setup_models.sh` and the Modelfiles (`models/modelfiles/`) for the model copies with a built-in context size. |
 | `langtest/langtest.py`, `langtest/snippets.py` | Language test: write-and-run tasks, plus output prediction. |
 | `langtest/results.jsonl`, `langtest/run.log` | Raw results of the language test, including every model reply. |
 | `langtest/grade_external.py`, `langtest/results_external.jsonl` | Grades answers from models outside Ollama (for example Claude), and their results. |
 | `langtest/progress.py` | Prints one line of progress for a running language test. |
 | `langtest/transcript_*.md` | Readable prompts and answers for each model. |
+| `langtest/queue_default_ctx.sh` | One-off queue (2026-12-05) that ran gemma4:12b-it-qat at the default context after another run. |
+| `usage/` | Logs local model calls made by Claude Code, and compares them with cloud usage (see "Usage tracking"). Install with `usage/install-usage-hook.sh`. |
 
 ## How to test a new model
 
 1. **Pull it:** `ollama pull <model>`.
 2. **Find its full-GPU context limit** (see test 1): `python3 gpu_fit/gpu_fit.py <model> <ctx that fits> <ctx that may not>`.
    Then **check the logs** as described below. Don't rely on the percentage in `ollama ps`.
-3. **Make a copy with that context built in** (see `modelfiles/`), for example:
+3. **Make a copy with that context built in** (see `models/modelfiles/`), for example:
    ```
    FROM <model>
    PARAMETER num_ctx <limit>
    ```
-   `ollama create <model>-<size> -f <file>`, and add the copy with its fill sizes to `ALL_MODELS` in
+   `ollama create <model>-<size> -f <file>`. Save the file in `models/modelfiles/` and add it to the list in
+   `models/setup_models.sh`, so the model can be restored later. Add the copy with its fill sizes to `ALL_MODELS` in
    `context_test/context_test_builtin.py`. The MCP server doesn't pass `num_ctx` on, so the context
    size has to be built into the model.
 4. **Run the recall test** (test 2): `python3 context_test/context_test_builtin.py <model-copy>`.
@@ -369,18 +372,19 @@ All planned tests are done (2026-12-05). Not done yet:
 
 ## Usage tracking (local vs cloud)
 
-- `usage/log_local_usage.py` is a PostToolUse hook in `~/.claude/settings.json` on `ollama_chat` and `ollama_generate`.
-  Each call Claude Code makes to a local model adds one line to `~/.claude/local-ai-usage.jsonl`: time, session,
-  folder, model, characters in and out, estimated tokens (4 characters per token, since the Ollama MCP tool
-  doesn't return real counts) and duration.
+- `usage/install-usage-hook.sh` adds a PostToolUse hook to `~/.claude/settings.json` on `ollama_chat` and
+  `ollama_generate`. Each call Claude Code makes to a local model adds one line to `~/.claude/local-ai-usage.jsonl`:
+  time, session, folder, model, characters in and out, estimated tokens (4 characters per token, since the Ollama
+  MCP tool doesn't return real counts) and duration.
 - `python3 usage/usage_report.py [days]` prints a table by day of cloud usage (real token counts from Claude Code's
   transcripts) next to local usage. Transcripts are deleted after 30 days by default, so cloud history only goes back that far.
+- Details: [`usage/README.md`](usage/README.md).
 
 ## Restoring the models
 
-`./setup_models.sh` downloads the base models and recreates the versions with the larger context from
-`modelfiles/`. Models already present are skipped, so it can be run again after an interruption. Name models
-to set up only those, e.g. `./setup_models.sh gemma4:26b-a4b-iq3s-30k gpt-oss:20b-8k`; `--dry-run` shows the steps
+`models/setup_models.sh` downloads the base models and recreates the versions with the larger context from
+`models/modelfiles/`. Models already present are skipped, so it can be run again after an interruption. Name models
+to set up only those, e.g. `models/setup_models.sh gemma4:26b-a4b-iq3s-30k gpt-oss:20b-8k`; `--dry-run` shows the steps
 without running them. All four together need about 39 GB of disk.
 
 ## Requirements

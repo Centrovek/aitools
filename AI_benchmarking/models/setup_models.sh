@@ -1,10 +1,10 @@
 #!/usr/bin/env bash
 # Download the benchmarked Ollama models and add the versions with full-GPU context sizes.
-# Usage: ./setup_models.sh [--dry-run] [model ...]
+# Usage: models/setup_models.sh [--dry-run] [model ...]
 #   With no model names, sets up every model below. Name models to set up only those,
-#   by base name or context name, e.g.: ./setup_models.sh gpt-oss:20b-8k gemma4:26b-a4b-iq3s-30k
+#   by base name or context name, e.g.: models/setup_models.sh gpt-oss:20b-8k gemma4:26b-a4b-iq3s-30k
 # Models already present are skipped, so it is safe to run again after an interruption.
-# Context sizes come from modelfiles/*.Modelfile; see README.md, "Test 1", for how they were found.
+# Context sizes come from modelfiles/*.Modelfile; see ../README.md, "Test 1", for how they were found.
 set -euo pipefail
 
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
