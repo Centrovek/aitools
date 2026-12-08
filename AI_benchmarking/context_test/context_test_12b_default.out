@@ -1,0 +1,5 @@
+| gemma4:12b-it-qat | 4096 | 4096 | 3191 | 3/3 | 92.9 | 100% | 7 |
+
+| Model | Requested | Loaded | Prompt tokens | Recall | Tokens/s | On GPU | Seconds |
+|---|---|---|---|---|---|---|---|
+| gemma4:12b-it-qat | 4096 | 4096 | 3191 | 3/3 | 92.9 | 100% | 7 |

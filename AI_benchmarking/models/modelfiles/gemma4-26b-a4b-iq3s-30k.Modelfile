@@ -1,0 +1,2 @@
+FROM hf.co/unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ3_S
+PARAMETER num_ctx 30720
