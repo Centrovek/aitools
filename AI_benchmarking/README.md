@@ -376,6 +376,13 @@ All planned tests are done (2026-12-05). Not done yet:
 - `python3 usage/usage_report.py [days]` prints a table by day of cloud usage (real token counts from Claude Code's
   transcripts) next to local usage. Transcripts are deleted after 30 days by default, so cloud history only goes back that far.
 
+## Restoring the models
+
+`./setup_models.sh` downloads the base models and recreates the versions with the larger context from
+`modelfiles/`. Models already present are skipped, so it can be run again after an interruption. Name models
+to set up only those, e.g. `./setup_models.sh gemma4:26b-a4b-iq3s-30k gpt-oss:20b-8k`; `--dry-run` shows the steps
+without running them. All four together need about 39 GB of disk.
+
 ## Requirements
 
 - Ollama at `http://localhost:11434`, plus `python3` (standard library only).
