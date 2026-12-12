@@ -2,6 +2,20 @@
 
 A collection of helpful scripts and tools created with AI assistance.
 
+## Hello, Welcome to AI Tools
+This entire repository and for that matter all of my repositories are almost entirely coded using AI. This section is the only section written by hand. Here is my hodgepodge of one off programs and scripts that I used to fix an annoyances I've had. If it worked for me I uploaded it. If you want me to fix something convince me I'm affected and I'll have the AI work something out. I do have a little bit of programming background, but no professional experience. While I don't do it for every program here, I do attempt to look over some of the code, and attempt to completely comprehend critical parts of critical scripts. Since I feel that AI code is essentially built from everyone's code. I will be making most of what I make, available for free.
+
+Thanks for Visiting
+--- Centrovek
+
+## Current projects: Actively working on
+- Proxmox UI overhaul
+- Homelab auth server - Simple homelab central auth server, punch list includes OpenID Connect compatibility
+- Reminders App - Home served reminder app accessible through web or android app
+
+## Dead projects: 
+- citadel-auth - I got a little carried away with the first build of HomeLab-Auth, when I started creating features to deal with rogue admins I realized I was getting a little of topic.... I probably going to revisit this when I'm bored
+
 ## Layout
 
 - Everything goes in a **category folder** (for example `linux/`, `proxmox/`). Add new categories as needed.
