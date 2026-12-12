@@ -2,11 +2,13 @@
 
 A collection of helpful scripts and tools created with AI assistance.
 
+<!-- HUMAN-ONLY:START — written by hand. AI tools must not edit anything between these markers. -->
 ## Hello, Welcome to AI Tools
 This entire repository and for that matter all of my repositories are almost entirely coded using AI. This section is the only section written by hand. Here is my hodgepodge of one off programs and scripts that I used to fix an annoyances I've had. If it worked for me I uploaded it. If you want me to fix something convince me I'm affected and I'll have the AI work something out. I do have a little bit of programming background, but no professional experience. While I don't do it for every program here, I do attempt to look over some of the code, and attempt to completely comprehend critical parts of critical scripts. Since I feel that AI code is essentially built from everyone's code. I will be making most of what I make, available for free.
 
 Thanks for Visiting
 --- Centrovek
+<!-- HUMAN-ONLY:END -->
 
 ## Current projects: Actively working on
 - Proxmox UI overhaul
